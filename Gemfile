@@ -67,7 +67,7 @@ group :test do
   gem "selenium-webdriver"
   gem "factory_bot_rails"
   gem "faker"
-  gem "minitest", "~> 6.0"
+  gem "minitest", "~> 6.1"
 end
 
 group :development do
